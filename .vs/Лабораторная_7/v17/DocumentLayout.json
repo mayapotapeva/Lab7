@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0440\u043E\u043B\u0434\u0430\u0432\u0432\u0430\u043F\u043E\u044C\u043B\\source\\repos\\\u041F\u043E\u0442\u0430\u043F\u044C\u0435\u0432\u0430_\u042D\u0412\u041C\u0431-24-1\\\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F_7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45C5F444-55D3-4CBF-A6F3-A9B94499AE8A}|\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F_7.vcxproj|C:\\Users\\\u0440\u043E\u043B\u0434\u0430\u0432\u0432\u0430\u043F\u043E\u044C\u043B\\source\\repos\\\u041F\u043E\u0442\u0430\u043F\u044C\u0435\u0432\u0430_\u042D\u0412\u041C\u0431-24-1\\\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F_7\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{45C5F444-55D3-4CBF-A6F3-A9B94499AE8A}|\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F_7.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0440\u043E\u043B\u0434\u0430\u0432\u0432\u0430\u043F\u043E\u044C\u043B\\source\\repos\\\u041F\u043E\u0442\u0430\u043F\u044C\u0435\u0432\u0430_\u042D\u0412\u041C\u0431-24-1\\\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F_7\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\\u0440\u043E\u043B\u0434\u0430\u0432\u0432\u0430\u043F\u043E\u044C\u043B\\source\\repos\\\u041F\u043E\u0442\u0430\u043F\u044C\u0435\u0432\u0430_\u042D\u0412\u041C\u0431-24-1\\\u041B\u0430\u0431\u043E\u0440\u0430\u0442\u043E\u0440\u043D\u0430\u044F_7\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-13T06:33:01.33Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

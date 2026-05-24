@@ -1,0 +1,15 @@
+﻿  main.cpp
+C:\Users\ролдаввапоьл\source\repos\Потапьева_ЭВМб-24-1\Лабораторная_7\main.cpp(1,10): error C1083: Не удается открыть файл включение: GL/glew.h: No such file or directory,
+  Mesh.cpp
+C:\Users\ролдаввапоьл\source\repos\Потапьева_ЭВМб-24-1\Лабораторная_7\Mesh.h(4,10): error C1083: Не удается открыть файл включение: GL/glew.h: No such file or directory,
+  (компиляция исходного файла "Mesh.cpp")
+  
+  Model.cpp
+C:\Users\ролдаввапоьл\source\repos\Потапьева_ЭВМб-24-1\Лабораторная_7\Model.h(4,10): error C1083: Не удается открыть файл включение: GL/glew.h: No such file or directory,
+  (компиляция исходного файла "Model.cpp")
+  
+  Shader.cpp
+C:\Users\ролдаввапоьл\source\repos\Потапьева_ЭВМб-24-1\Лабораторная_7\Shader.h(2,10): error C1083: Не удается открыть файл включение: GL/glew.h: No such file or directory,
+  (компиляция исходного файла "Shader.cpp")
+  
+  Создание кода...
